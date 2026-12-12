@@ -2,6 +2,60 @@
     "type": "FeatureCollection",
     "features": [
         {
+            "type": "Feature",
+            "geometry": {
+                "type": "GeometryCollection",
+                "geometries": [
+                    {
+                        "type": "Point",
+                        "coordinates": [
+                            142.66259896419484,
+                            -38.268395809161184
+                        ]
+                    },
+                    {
+                        "type": "Polygon",
+                        "coordinates": [
+                            [
+                                [
+                                    142.59959923885026,
+                                    -38.26193486595065
+                                ],
+                                [
+                                    142.70465600154554,
+                                    -38.23321968072321
+                                ],
+                                [
+                                    142.72559868953945,
+                                    -38.29966526678529
+                                ],
+                                [
+                                    142.6346181597487,
+                                    -38.30357193759916
+                                ],
+                                [
+                                    142.59959923885026,
+                                    -38.26193486595065
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            },
+            "properties": {
+                "feedType": "warning",
+                "sourceTitle": "Advice",
+                "category": "advice",
+                "subcategory": "fire",
+                "status": "minor",
+                "created": "2026-12-12T17:58:15+11:00",
+                "updated": "2026-12-12T17:58:15+11:00",
+                "id": "43992",
+                "location": "Framlingham, Purnim, Wangoom, Panmure",
+                "title": "warning: advice"
+            }
+        },
+        {
             "properties": {
                 "feedType": "incident",
                 "sourceTitle": "Gazette - Macarthur Penshurst Road",
@@ -44,6 +98,29 @@
                 "coordinates": [
                     142.8836688,
                     -35.0430624
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Longwood - Township",
+                "category": "fire",
+                "subcategory": "planned burn",
+                "status": "patrolled",
+                "created": "2026-12-12T14:31:16+11:00",
+                "updated": "2026-12-12T14:31:16+11:00",
+                "id": 3021859,
+                "location": "0.1Km W Of Longwood",
+                "size": "20.23",
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.4158127,
+                    -36.8026255
                 ]
             }
         },
@@ -211,12 +288,81 @@
         {
             "properties": {
                 "feedType": "incident",
+                "sourceTitle": "Framlingham Forest - Forest Rd",
+                "category": "fire",
+                "subcategory": "bushfire",
+                "status": "not yet under control",
+                "created": "2026-12-12T16:00:00+11:00",
+                "updated": "2026-12-12T18:32:53+11:00",
+                "id": 102714007,
+                "location": "4Km Sw Framlingham ",
+                "size": 5,
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    142.6603,
+                    -38.2662
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Mcintyre - Obriens Dr",
+                "category": "fire",
+                "subcategory": "bushfire",
+                "status": "safe",
+                "created": "2026-12-09T16:20:00+11:00",
+                "updated": "2026-12-12T19:16:57+11:00",
+                "id": 102721032,
+                "location": "2.2Km W Of Mcintyre",
+                "size": 0.25,
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    143.6674752427363,
+                    -36.68233915179345
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Rochester - Webb Rd",
+                "category": "fire",
+                "subcategory": "bushfire",
+                "status": "under control",
+                "created": "2026-12-12T16:45:00+11:00",
+                "updated": "2026-12-12T17:54:27+11:00",
+                "id": 102721034,
+                "location": "2.1 Km Ne Of Rochester ",
+                "size": 1.44,
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    144.7280993040428,
+                    -36.35706515926933
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
                 "sourceTitle": "Wild Dog Ck - Lukies Road - Numurkah",
                 "category": "fire",
                 "subcategory": "bushfire",
                 "status": "under control",
                 "created": "2026-12-09T17:30:00+11:00",
-                "updated": "2026-12-11T15:21:47+11:00",
+                "updated": "2026-12-12T12:22:39+11:00",
                 "id": 102737031,
                 "location": "Wild Dog Creek",
                 "size": 49,
@@ -234,66 +380,246 @@
         {
             "properties": {
                 "feedType": "incident",
-                "sourceTitle": "Undefined",
-                "category": "building damage",
-                "subcategory": "building damage",
-                "status": "request for assistance",
-                "created": "2026-12-12T04:23:43+11:00",
-                "updated": "2026-12-12T04:25:57+11:00",
-                "id": "ESTA:261251126",
-                "location": "Altona North",
-                "title": "incident: building damage"
-            },
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    144.84797132058557,
-                    -37.84596459533463
-                ]
-            }
-        },
-        {
-            "properties": {
-                "feedType": "incident",
-                "sourceTitle": "St Albans",
+                "sourceTitle": "Cobram - Koonoomoo",
                 "category": "fire",
-                "subcategory": "structure fire",
-                "status": "safe",
-                "created": "2026-12-12T04:12:42+11:00",
-                "updated": "2026-12-12T04:25:58+11:00",
-                "id": "ESTA:261210148",
-                "location": "St Albans",
+                "subcategory": "bushfire",
+                "status": "under control",
+                "created": "2026-12-12T07:00:00+11:00",
+                "updated": "2026-12-12T11:06:18+11:00",
+                "id": 102737032,
+                "location": "Tocumwal Regional Park",
+                "size": 0.5,
                 "title": "incident: fire"
             },
             "type": "Feature",
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    144.78571776670069,
-                    -37.73566852907826
+                    145.53351528008122,
+                    -35.83508762512038
                 ]
             }
         },
         {
             "properties": {
                 "feedType": "incident",
-                "sourceTitle": "Altona North",
-                "category": "hazardous material",
-                "subcategory": "hazardous material",
-                "status": "safe",
-                "created": "2026-12-12T04:21:45+11:00",
-                "updated": "2026-12-12T04:34:15+11:00",
-                "id": "ESTA:261210149",
-                "location": "Berkeley Cr, Altona North",
-                "title": "incident: hazardous material"
+                "sourceTitle": "Murchison - Oval Bend Camp Area",
+                "category": "fire",
+                "subcategory": "bushfire",
+                "status": "under control",
+                "created": "2026-12-12T14:15:00+11:00",
+                "updated": "2026-12-12T16:19:22+11:00",
+                "id": 102737033,
+                "location": "Oval Bend Camp Area",
+                "size": 0.1,
+                "title": "incident: fire"
             },
             "type": "Feature",
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    144.84798079142175,
-                    -37.84595194073691
+                    145.2217,
+                    -36.6025
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Flat Rock Rd",
+                "category": "fire",
+                "subcategory": "building fire",
+                "status": "responding",
+                "created": "2026-12-12T19:42:00+11:00",
+                "updated": "2026-12-12T19:42:00+11:00",
+                "id": "ESTA:261210711",
+                "location": "Flat Rock Rd, Beechworth",
+                "size": "Small",
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    146.6551866111083,
+                    -36.348396281237754
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Surrey Hills",
+                "category": "fire",
+                "subcategory": "non structure fire",
+                "status": "safe",
+                "created": "2026-12-12T19:29:19+11:00",
+                "updated": "2026-12-12T19:42:22+11:00",
+                "id": "ESTA:261210702",
+                "location": "Guildford Rd, Surrey Hills",
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.09366496151412,
+                    -37.82211830329244
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Undefined",
+                "category": "building damage",
+                "subcategory": "building damage",
+                "status": "request for assistance",
+                "created": "2026-12-12T19:43:41+11:00",
+                "updated": "2026-12-12T19:51:35+11:00",
+                "id": "ESTA:261251195",
+                "location": "Fitzroy",
+                "title": "incident: building damage"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    144.97787640294527,
+                    -37.79683771655794
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Undefined",
+                "category": "building damage",
+                "subcategory": "building damage",
+                "status": "request for assistance",
+                "created": "2026-12-12T19:44:05+11:00",
+                "updated": "2026-12-12T19:51:35+11:00",
+                "id": "ESTA:261251196",
+                "location": "Fitzroy",
+                "title": "incident: building damage"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    144.97793316050797,
+                    -37.79683869110505
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Balwyn",
+                "category": "fire",
+                "subcategory": "non structure fire",
+                "status": "safe",
+                "created": "2026-12-12T19:42:36+11:00",
+                "updated": "2026-12-12T19:47:11+11:00",
+                "id": "ESTA:261210715",
+                "location": "Balwyn",
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.06233629250997,
+                    -37.80175562640091
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Undefined",
+                "category": "tree down",
+                "subcategory": "tree down",
+                "status": "request for assistance",
+                "created": "2026-12-12T19:49:11+11:00",
+                "updated": "2026-12-12T19:51:34+11:00",
+                "id": "ESTA:261251198",
+                "location": "St Kilda",
+                "title": "incident: tree down"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    144.9792541065945,
+                    -37.861673946316536
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Untitled",
+                "category": "rescue",
+                "subcategory": "road accident",
+                "status": "safe",
+                "created": "2026-12-12T19:16:00+11:00",
+                "updated": "2026-12-12T19:46:00+11:00",
+                "id": "ESTA:261210691",
+                "location": "Narre Warren South",
+                "size": "Small",
+                "title": "incident: rescue"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.29911485490737,
+                    -38.065282597828215
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Undefined",
+                "category": "tree down",
+                "subcategory": "tree down",
+                "status": "request for assistance",
+                "created": "2026-12-12T19:53:11+11:00",
+                "updated": "2026-12-12T19:53:27+11:00",
+                "id": "ESTA:261251199",
+                "location": "Korumburra",
+                "title": "incident: tree down"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.81257837107432,
+                    -38.43522909391373
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Croydon South",
+                "category": "fire",
+                "subcategory": "structure fire",
+                "status": "safe",
+                "created": "2026-12-12T19:25:48+11:00",
+                "updated": "2026-12-12T19:53:35+11:00",
+                "id": "ESTA:261210697",
+                "location": "Homer Av, Croydon South",
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.28397263537227,
+                    -37.81731171074753
                 ]
             }
         },
@@ -24282,14 +24608,14 @@
         {
             "properties": {
                 "feedType": "incident",
-                "sourceTitle": "Stokes Av",
+                "sourceTitle": "Framlingham Rd",
                 "category": "fire",
-                "subcategory": "other",
-                "status": "safe",
-                "created": "2026-12-12T03:20:00+11:00",
-                "updated": "2026-12-12T03:37:00+11:00",
-                "id": "ESTA:261210137",
-                "location": "Stokes Av, Cobram",
+                "subcategory": "bushfire",
+                "status": "not yet under control",
+                "created": "2026-12-12T15:01:00+11:00",
+                "updated": "2026-12-12T17:22:00+11:00",
+                "id": "ESTA:261210543",
+                "location": "Framlingham Rd, Purnim",
                 "size": "Small",
                 "title": "incident: fire"
             },
@@ -24297,22 +24623,22 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    145.6484717312787,
-                    -35.91315617203505
+                    142.66375112207436,
+                    -38.25573676558152
                 ]
             }
         },
         {
             "properties": {
                 "feedType": "incident",
-                "sourceTitle": "Duff St",
+                "sourceTitle": "Calder Hwy",
                 "category": "fire",
                 "subcategory": "other",
                 "status": "safe",
-                "created": "2026-12-12T03:47:00+11:00",
-                "updated": "2026-12-12T04:00:00+11:00",
-                "id": "ESTA:261210143",
-                "location": "Duff St, Horsham",
+                "created": "2026-12-12T18:31:00+11:00",
+                "updated": "2026-12-12T19:06:00+11:00",
+                "id": "ESTA:261210669",
+                "location": "Calder Hwy, Wycheproof",
                 "size": "Small",
                 "title": "incident: fire"
             },
@@ -24320,22 +24646,68 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    142.20313298238926,
-                    -36.726144692486315
+                    143.22554775002126,
+                    -36.05680394815665
                 ]
             }
         },
         {
             "properties": {
                 "feedType": "incident",
-                "sourceTitle": "Heaths Rd",
+                "sourceTitle": "Untitled",
+                "category": "fire",
+                "subcategory": "bushfire",
+                "status": "safe",
+                "created": "2026-12-12T16:23:00+11:00",
+                "updated": "2026-12-12T19:07:00+11:00",
+                "id": "ESTA:261210593",
+                "location": "Rochester",
+                "size": "Small",
+                "title": "incident: fire"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    144.7232340724317,
+                    -36.358063111715566
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Untitled",
+                "category": "other",
+                "subcategory": "other",
+                "status": "safe",
+                "created": "2026-12-12T19:01:00+11:00",
+                "updated": "2026-12-12T19:09:00+11:00",
+                "id": "ESTA:261210682",
+                "location": "Belgrave",
+                "size": "Small",
+                "title": "incident: other"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    145.3537513776357,
+                    -37.9200122544862
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Mitchell St",
                 "category": "fire",
                 "subcategory": "building fire",
-                "status": "responding",
-                "created": "2026-12-12T04:33:00+11:00",
-                "updated": "2026-12-12T04:33:00+11:00",
-                "id": "ESTA:261210151",
-                "location": "Heaths Rd, Hoppers Crossing",
+                "status": "safe",
+                "created": "2026-12-12T18:59:00+11:00",
+                "updated": "2026-12-12T19:12:00+11:00",
+                "id": "ESTA:261210679",
+                "location": "Mitchell St, Paynesville",
                 "size": "Small",
                 "title": "incident: fire"
             },
@@ -24343,8 +24715,53 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    144.68001591239218,
-                    -37.87699885753065
+                    147.7252637723034,
+                    -37.91508016570532
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Dunlop St",
+                "category": "other",
+                "subcategory": "other",
+                "status": "safe",
+                "created": "2026-12-12T19:07:00+11:00",
+                "updated": "2026-12-12T19:28:00+11:00",
+                "id": "ESTA:261210687",
+                "location": "Dunlop St, Yarrawonga",
+                "size": "Small",
+                "title": "incident: other"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    146.00821325956906,
+                    -36.01751511543388
+                ]
+            }
+        },
+        {
+            "properties": {
+                "feedType": "incident",
+                "sourceTitle": "Undefined",
+                "category": "building damage",
+                "subcategory": "building damage",
+                "status": "request for assistance",
+                "created": "2026-12-12T19:41:29+11:00",
+                "updated": "2026-12-12T19:51:32+11:00",
+                "id": "ESTA:261251193",
+                "location": "Fitzroy",
+                "title": "incident: building damage"
+            },
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    144.97799900585963,
+                    -37.79650638496265
                 ]
             }
         }
